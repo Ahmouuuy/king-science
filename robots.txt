@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmouuuy.github.io/king-science/sitemap.xml
